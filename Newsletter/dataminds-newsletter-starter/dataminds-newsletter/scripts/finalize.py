@@ -48,7 +48,7 @@ DEFAULT_MEDIA_IDS = {
     "News_Microsoft_Fabric": "2801",
     "News_Power_BI": "2802",
     "News_Real_Time_Intelligence": "2803",
-    # "News_SQL_Server": "",  # upload image and add ID here when first used
+    "News_SQL_Server": "2835",
 }
 
 
