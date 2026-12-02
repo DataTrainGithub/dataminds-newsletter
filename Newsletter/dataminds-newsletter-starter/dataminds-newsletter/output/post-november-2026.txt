@@ -1,0 +1,126 @@
+[vc_row][vc_column][vc_column_text]
+<h1>dataMinds News Round up -<br />
+November 2026</h1>
+[/vc_column_text][/vc_column][/vc_row]
+[us_separator size="large"]
+[vc_row css=".vc_custom_1633617659553{margin-top: -50px !important;margin-bottom: -50px !important;}"][vc_column width="2/3"]
+[vc_column_text]<h3>Agentic data engineering is here! Project Osmos: What, Why and How?</h3>
+<p>In "<strong>Agentic data engineering is here! Project Osmos: What, Why and How?</strong>", Nikola Ilic puts Fabric's Project Osmos through a demanding real-world test: building a lakehouse from Vienna's public transport GTFS feeds. The agent plans and runs Spark notebooks, validates results, and carries tasks across feed versions, but Ilic checks its work independently. That matters: a subtle daylight-saving error survived the agent's checks, while its route comparison also mistook changing IDs for service changes. He measures the compute cost, human review effort, and the safeguards needed before trusting the output. A candid field report on where an autonomous data engineering agent helps, and where engineering judgment still has to lead.</p>
+<p>Author: Nikola Ilic</p>[/vc_column_text]
+[us_btn label="Read more" link="url:https%3A%2F%2Fdata-mozart.com%2Fagentic-data-engineering-is-here-project-osmos-what-why-and-how%2F|title:Read%20more|target:%20_blank|"]
+[us_separator size="small"]
+[/vc_column][vc_column width="1/3" offset="vc_hidden-xs"]
+[us_image image="2798" size="medium" align="right" style="shadow-2" onclick="custom_link" link="url:https%3A%2F%2Fdata-mozart.com%2Fagentic-data-engineering-is-here-project-osmos-what-why-and-how%2F||target:%20_blank|" animate="afr" animate_delay="1"]
+[/vc_column][/vc_row][vc_row css=".vc_custom_1633617659553{margin-top: -50px !important;margin-bottom: -50px !important;}"][vc_column width="2/3"]
+[vc_column_text]<h3>Adopting AI inside an organization that has to pass a compliance audit</h3>
+<p>In "<strong>Adopting AI inside an organization that has to pass a compliance audit</strong>", Tobias Zimmergren translates SOC 2, ISO 27001, GDPR, and the EU AI Act into seven practical questions about AI systems: what data they touch, where it goes, who can access them, and whether their operation can be evidenced. He turns those questions into engineering controls, including an AI inventory, data-classification rules, dedicated identities, endpoint allow-lists, redacted logs, and human approval for high-impact actions. The post also separates responsibilities across adopters, engineers, operations, and business owners. A useful governance playbook that treats audit readiness as system design, not paperwork after deployment.</p>
+<p>Author: Tobias Zimmergren</p>[/vc_column_text]
+[us_btn label="Read more" link="url:https%3A%2F%2Fzimmergren.net%2Fai-and-compliance%2F|title:Read%20more|target:%20_blank|"]
+[us_separator size="small"]
+[/vc_column][vc_column width="1/3" offset="vc_hidden-xs"]
+[us_image image="2798" size="medium" align="right" style="shadow-2" onclick="custom_link" link="url:https%3A%2F%2Fzimmergren.net%2Fai-and-compliance%2F||target:%20_blank|" animate="afr" animate_delay="1"]
+[/vc_column][/vc_row][vc_row css=".vc_custom_1633617659553{margin-top: -50px !important;margin-bottom: -50px !important;}"][vc_column width="2/3"]
+[vc_column_text]<h3>How to make agent-built dashboards behave the way users expect</h3>
+<p>In "<strong>How to make agent-built dashboards behave the way users expect</strong>", Ruben Van de Voorde argues that generated dashboards need familiar interaction rules, not just plausible charts. He lays out patterns drawn from Power BI and other BI tools: hover for detail, click to select, make selections affect the other visuals on the page, and show users which filters and selections are active. The article explains how inconsistent interactions can undermine intuition and even lead people to misread results. It also offers a configurable widget for turning UX choices into instructions for coding agents. A timely reminder that a dashboard's behavior is part of its data quality.</p>
+<p>Author: Ruben Van de Voorde</p>[/vc_column_text]
+[us_btn label="Read more" link="url:https%3A%2F%2Ftabulareditor.com%2Fblog%2Fmake-agent-built-dashboards-behave-the-way-users-expect|title:Read%20more|target:%20_blank|"]
+[us_separator size="small"]
+[/vc_column][vc_column width="1/3" offset="vc_hidden-xs"]
+[us_image image="2798" size="medium" align="right" style="shadow-2" onclick="custom_link" link="url:https%3A%2F%2Ftabulareditor.com%2Fblog%2Fmake-agent-built-dashboards-behave-the-way-users-expect||target:%20_blank|" animate="afr" animate_delay="1"]
+[/vc_column][/vc_row][vc_row css=".vc_custom_1633617659553{margin-top: -50px !important;margin-bottom: -50px !important;}"][vc_column width="2/3"]
+[vc_column_text]<h3>Handling Errors Action Sequences In Dataflows Gen2</h3>
+<p>In "<strong>Handling Errors Action Sequences In Dataflows Gen2</strong>", Chris Webb explores what happens when an M action in a Dataflow Gen2 sequence fails. His example sends two emails: when the first address is invalid, the sequence fails and neither message goes out. Wrapping each action in M's <code>Action.Try</code> changes the outcome: the refresh succeeds, the invalid send is handled, and the second valid email is still delivered. Webb connects the behavior to action sequences and points to earlier writing on the M action model. A compact, practical lesson for anyone orchestrating side effects in Power Query.</p>
+<p>Author: Chris Webb</p>[/vc_column_text]
+[us_btn label="Read more" link="url:https%3A%2F%2Fblog.crossjoin.co.uk%2F2026%2F11%2F29%2Fhandling-errors-action-sequences-in-dataflows-gen2%2F|title:Read%20more|target:%20_blank|"]
+[us_separator size="small"]
+[/vc_column][vc_column width="1/3" offset="vc_hidden-xs"]
+[us_image image="2799" size="medium" align="right" style="shadow-2" onclick="custom_link" link="url:https%3A%2F%2Fblog.crossjoin.co.uk%2F2026%2F11%2F29%2Fhandling-errors-action-sequences-in-dataflows-gen2%2F||target:%20_blank|" animate="afr" animate_delay="1"]
+[/vc_column][/vc_row][vc_row css=".vc_custom_1633617659553{margin-top: -50px !important;margin-bottom: -50px !important;}"][vc_column width="2/3"]
+[vc_column_text]<h3>F0 is cheaper until it isn't! 4 real cases for Fabric on-demand billing</h3>
+<p>In "<strong>F0 is cheaper until it isn't! 4 real cases for Fabric on-demand billing</strong>", Nikola Ilic tests when Fabric's new consumption-based billing can beat a provisioned capacity, and when its multipliers reverse the saving. His worked examples compare a small warehouse, the same workload with a semantic-model refresh, a hybrid F64 during a sales spike, and a runaway query. The key distinction is that on-demand usage has no smoothing, and moving a category off capacity bills the whole category rather than only its excess. Ilic also warns that spend limits are not hard billing caps. A welcome set of numbers for teams weighing F0 against a fixed SKU.</p>
+<p>Author: Nikola Ilic</p>[/vc_column_text]
+[us_btn label="Read more" link="url:https%3A%2F%2Fdata-mozart.com%2Ff0-is-cheaper-until-it-isnt-4-real-cases-for-fabric-on-demand-billing%2F|title:Read%20more|target:%20_blank|"]
+[us_separator size="small"]
+[/vc_column][vc_column width="1/3" offset="vc_hidden-xs"]
+[us_image image="2801" size="medium" align="right" style="shadow-2" onclick="custom_link" link="url:https%3A%2F%2Fdata-mozart.com%2Ff0-is-cheaper-until-it-isnt-4-real-cases-for-fabric-on-demand-billing%2F||target:%20_blank|" animate="afr" animate_delay="1"]
+[/vc_column][/vc_row][vc_row css=".vc_custom_1633617659553{margin-top: -50px !important;margin-bottom: -50px !important;}"][vc_column width="2/3"]
+[vc_column_text]<h3>Fabric Capacity Smoothing: Why This Morning's Job Is Slowing This Afternoon's Reports</h3>
+<p>In "<strong>Fabric Capacity Smoothing: Why This Morning's Job Is Slowing This Afternoon's Reports</strong>", Tom Owen explains why a capacity can look quiet at 2pm while reports still crawl. Fabric smooths background work such as semantic-model refreshes across 24 hours, so a job that finished at 6am can keep consuming part of every later timepoint. Owen works through an F8 example where a refresh commits 25% of daily capacity, before other scheduled jobs leave little headroom for interactive queries. He also explains overage, throttling stages, and burndown, then points readers to the Capacity Metrics charts that reveal the cause. A clear guide to diagnosing yesterday's workload in today's report performance.</p>
+<p>Author: Tom Owen</p>[/vc_column_text]
+[us_btn label="Read more" link="url:https%3A%2F%2Fwww.purplefrogsystems.com%2F2026%2F11%2Ffabric-capacity-smoothing%2F|title:Read%20more|target:%20_blank|"]
+[us_separator size="small"]
+[/vc_column][vc_column width="1/3" offset="vc_hidden-xs"]
+[us_image image="2801" size="medium" align="right" style="shadow-2" onclick="custom_link" link="url:https%3A%2F%2Fwww.purplefrogsystems.com%2F2026%2F11%2Ffabric-capacity-smoothing%2F||target:%20_blank|" animate="afr" animate_delay="1"]
+[/vc_column][/vc_row][vc_row css=".vc_custom_1633617659553{margin-top: -50px !important;margin-bottom: -50px !important;}"][vc_column width="2/3"]
+[vc_column_text]<h3>Making Sense of Microsoft's Next Chapter in Data Governance</h3>
+<p>In "<strong>Making Sense of Microsoft's Next Chapter in Data Governance</strong>", James Wood examines Microsoft's plan to end support for Purview Data Governance on November 12, 2027, and shift governance investment toward Fabric and the OneLake Catalog. He distinguishes those catalog and lineage capabilities from Purview's continuing information-protection and compliance role, then asks whether OneLake can cover requirements across SAP, Databricks, and other non-Fabric systems. A practical inventory of assets, processes, dependencies, and migration questions helps teams start assessing the transition. Wood's balanced point is that external data access through shortcuts is not automatically full governance of the source. A useful strategy piece for mixed-platform estates.</p>
+<p>Author: James Wood</p>[/vc_column_text]
+[us_btn label="Read more" link="url:https%3A%2F%2Fbowdark.com%2Fblog%2Fmicrosoft-fabric-purview-data-governance|title:Read%20more|target:%20_blank|"]
+[us_separator size="small"]
+[/vc_column][vc_column width="1/3" offset="vc_hidden-xs"]
+[us_image image="2801" size="medium" align="right" style="shadow-2" onclick="custom_link" link="url:https%3A%2F%2Fbowdark.com%2Fblog%2Fmicrosoft-fabric-purview-data-governance||target:%20_blank|" animate="afr" animate_delay="1"]
+[/vc_column][/vc_row][vc_row css=".vc_custom_1633617659553{margin-top: -50px !important;margin-bottom: -50px !important;}"][vc_column width="2/3"]
+[vc_column_text]<h3>Understanding Fabric Semantic Views</h3>
+<p>In "<strong>Understanding Fabric Semantic Views</strong>", Eugene Meidinger explains how YAML definitions in a Fabric lakehouse can hold table, relationship, and metric meaning closer to the data. He describes combining views to reuse definitions and publish a read-only Direct Lake semantic model, avoiding some of the constraints of stitching existing models together with a composite model. The analysis is notably measured: Fabric supports only part of the Apache Ossie format, generated models have limited external metadata access, and Git-connected workspaces and deployment pipelines are not yet supported. Meidinger sees semantic views as complementary to, not a replacement for, mature semantic models. A clear guide that separates the promising direction from today's preview limitations.</p>
+<p>Author: Eugene Meidinger</p>[/vc_column_text]
+[us_btn label="Read more" link="url:https%3A%2F%2Ftabulareditor.com%2Fblog%2Funderstanding-fabric-semantic-views|title:Read%20more|target:%20_blank|"]
+[us_separator size="small"]
+[/vc_column][vc_column width="1/3" offset="vc_hidden-xs"]
+[us_image image="2801" size="medium" align="right" style="shadow-2" onclick="custom_link" link="url:https%3A%2F%2Ftabulareditor.com%2Fblog%2Funderstanding-fabric-semantic-views||target:%20_blank|" animate="afr" animate_delay="1"]
+[/vc_column][/vc_row][vc_row css=".vc_custom_1633617659553{margin-top: -50px !important;margin-bottom: -50px !important;}"][vc_column width="2/3"]
+[vc_column_text]<h3>How your lakehouse design decisions affect Direct Lake performance</h3>
+<p>In "<strong>How your lakehouse design decisions affect Direct Lake performance</strong>", Nikola Ilic isolates how file layout and write patterns affect cold-query performance by testing seven versions of the same 500-million-row dataset. A fragmented layout ran a light query 17.5 times slower than the compact baseline, while V-Order and row-group size strongly influenced the time needed to load columns into memory. He also shows that Direct Lake does not prune files by partition, so partitioning helps limit rewrite impact rather than speed reads. Append-only writes preserve warm segments; merges and full overwrites can invalidate them. A rigorous benchmark with practical advice: test at production scale, optimize small files, and partition for maintenance blast radius.</p>
+<p>Author: Nikola Ilic</p>[/vc_column_text]
+[us_btn label="Read more" link="url:https%3A%2F%2Fdata-mozart.com%2Fhow-your-lakehouse-design-decisions-affect-direct-lake-performance%2F|title:Read%20more|target:%20_blank|"]
+[us_separator size="small"]
+[/vc_column][vc_column width="1/3" offset="vc_hidden-xs"]
+[us_image image="2801" size="medium" align="right" style="shadow-2" onclick="custom_link" link="url:https%3A%2F%2Fdata-mozart.com%2Fhow-your-lakehouse-design-decisions-affect-direct-lake-performance%2F||target:%20_blank|" animate="afr" animate_delay="1"]
+[/vc_column][/vc_row][vc_row css=".vc_custom_1633617659553{margin-top: -50px !important;margin-bottom: -50px !important;}"][vc_column width="2/3"]
+[vc_column_text]<h3>Microsoft Ignite Announcements Nov 2026</h3>
+<p>In "<strong>Microsoft Ignite Announcements Nov 2026</strong>", James Serra surveys the event's data-platform news, with a substantial focus on Microsoft Fabric. He covers Fabric Apps and Rayfin reaching general availability, Fabric IQ and data agents, OneLake interoperability, Data Factory updates, and Real-Time Intelligence, while separating generally available features from previews and coming-soon items. His broader reading is that analytics, business applications, and operational data are converging, but governance and lifecycle ownership still matter. Serra works at Microsoft and publishes this on his personal blog, not an official product blog. A useful Fabric-centered index to the announcements, best read with its availability caveats in view.</p>
+<p>Author: James Serra</p>[/vc_column_text]
+[us_btn label="Read more" link="url:https%3A%2F%2Fwww.jamesserra.com%2Farchive%2F2026%2F12%2Fmicrosoft-ignite-announcements-nov-2026%2F|title:Read%20more|target:%20_blank|"]
+[us_separator size="small"]
+[/vc_column][vc_column width="1/3" offset="vc_hidden-xs"]
+[us_image image="2801" size="medium" align="right" style="shadow-2" onclick="custom_link" link="url:https%3A%2F%2Fwww.jamesserra.com%2Farchive%2F2026%2F12%2Fmicrosoft-ignite-announcements-nov-2026%2F||target:%20_blank|" animate="afr" animate_delay="1"]
+[/vc_column][/vc_row][vc_row css=".vc_custom_1633617659553{margin-top: -50px !important;margin-bottom: -50px !important;}"][vc_column width="2/3"]
+[vc_column_text]<h3>Use Column Splitting to optimise Power BI semantic models</h3>
+<p>In "<strong>Use Column Splitting to optimise Power BI semantic models</strong>", Phil Seamark shows how splitting a large numeric fact column into whole and fractional components can improve compression and reduce model memory. Instead of rebuilding every row in DAX, the replacement measure sums each component and combines the totals. The technique is aimed at columns mostly used for additive aggregations, not distinct counts or filters on the original value. Seamark emphasizes validating signs, blanks, precision, and large totals before timing anything, then comparing model size, load or processing time, and representative query CPU. A careful optimization guide with the right caveat: smaller dictionaries do not guarantee faster reports.</p>
+<p>Author: Phil Seamark</p>[/vc_column_text]
+[us_btn label="Read more" link="url:https%3A%2F%2Fdax.tips%2F2026%2F11%2F02%2Fcolumn-splitting%2F|title:Read%20more|target:%20_blank|"]
+[us_separator size="small"]
+[/vc_column][vc_column width="1/3" offset="vc_hidden-xs"]
+[us_image image="2802" size="medium" align="right" style="shadow-2" onclick="custom_link" link="url:https%3A%2F%2Fdax.tips%2F2026%2F11%2F02%2Fcolumn-splitting%2F||target:%20_blank|" animate="afr" animate_delay="1"]
+[/vc_column][/vc_row][vc_row css=".vc_custom_1633617659553{margin-top: -50px !important;margin-bottom: -50px !important;}"][vc_column width="2/3"]
+[vc_column_text]<h3>Copilot on the Power BI Report Canvas vs. Modern Report Builder</h3>
+<p>In "<strong>Copilot on the Power BI Report Canvas vs. Modern Report Builder</strong>", James Serra compares Copilot's native report authoring with the emerging Power BI Desktop for Apps experience, formerly Modern Report Builder. The first creates Power BI reports; the second aims to create custom Fabric Apps from a trusted semantic model, with application workflows and possible write-back. Serra uses a sales example to show when a report is enough and when operational actions justify an app. He cautions that familiar chart behavior, security, licensing, availability, and feature parity must be verified rather than assumed. A useful architecture comparison for separating a polished demo from a supportable application.</p>
+<p>Author: James Serra</p>[/vc_column_text]
+[us_btn label="Read more" link="url:https%3A%2F%2Fwww.jamesserra.com%2Farchive%2F2026%2F11%2Fcopilot-on-the-power-bi-report-canvas-vs-modern-report-builder%2F|title:Read%20more|target:%20_blank|"]
+[us_separator size="small"]
+[/vc_column][vc_column width="1/3" offset="vc_hidden-xs"]
+[us_image image="2802" size="medium" align="right" style="shadow-2" onclick="custom_link" link="url:https%3A%2F%2Fwww.jamesserra.com%2Farchive%2F2026%2F11%2Fcopilot-on-the-power-bi-report-canvas-vs-modern-report-builder%2F||target:%20_blank|" animate="afr" animate_delay="1"]
+[/vc_column][/vc_row][vc_row css=".vc_custom_1633617659553{margin-top: -50px !important;margin-bottom: -50px !important;}"][vc_column width="2/3"]
+[vc_column_text]<h3>Off-histogram Cardinality Estimates in SQL Server</h3>
+<p>In "<strong>Off-histogram Cardinality Estimates in SQL Server</strong>", Erik Darling investigates how SQL Server estimates rows for values beyond the end of a statistics histogram, a familiar challenge for ascending keys. His video demo compares the default and legacy cardinality estimators, examines histogram amendment, and tests what happens after statistics are updated. The walkthrough follows a feedback proposal and shows why the available workarounds do not always give a satisfying estimate. Rather than reducing the issue to a single hint, Darling demonstrates the behavior with a stored procedure and controlled values inside and beyond the histogram. A focused performance lesson for anyone diagnosing plans on fast-growing tables.</p>
+<p>Author: Erik Darling</p>[/vc_column_text]
+[us_btn label="Read more" link="url:https%3A%2F%2Ferikdarling.com%2Foff-histogram-cardinality-estimates-in-sql-server%2F|title:Read%20more|target:%20_blank|"]
+[us_separator size="small"]
+[/vc_column][vc_column width="1/3" offset="vc_hidden-xs"]
+[us_image image="2835" size="medium" align="right" style="shadow-2" onclick="custom_link" link="url:https%3A%2F%2Ferikdarling.com%2Foff-histogram-cardinality-estimates-in-sql-server%2F||target:%20_blank|" animate="afr" animate_delay="1"]
+[/vc_column][/vc_row][vc_row css=".vc_custom_1633617659553{margin-top: -50px !important;margin-bottom: -50px !important;}"][vc_column width="2/3"]
+[vc_column_text]<h3>How to validate JSON in SQL Server and C# before it reaches production</h3>
+<p>In "<strong>How to validate JSON in SQL Server and C# before it reaches production</strong>", Syed Salman shows why valid JSON syntax is not the same as a valid business payload. He combines SQL Server's <code>ISJSON</code>, <code>JSON_PATH_EXISTS</code>, and check constraints with structural validation in C# using <code>System.Text.Json</code>. The article demonstrates a subtle duplicate-key discrepancy: SQL Server and .NET can return different values from the same document. Salman also benchmarks 100,000 inserts, finding that stronger checks add measurable cost while SQL Server 2025's JSON type used less storage in his test. A practical guide that balances integrity with workload-specific performance testing.</p>
+<p>Author: Syed Salman</p>[/vc_column_text]
+[us_btn label="Read more" link="url:https%3A%2F%2Fwww.red-gate.com%2Fsimple-talk%2Fdatabases%2Fsql-server%2Fvalidate-json-sql-server-isjson-csharp%2F|title:Read%20more|target:%20_blank|"]
+[us_separator size="small"]
+[/vc_column][vc_column width="1/3" offset="vc_hidden-xs"]
+[us_image image="2835" size="medium" align="right" style="shadow-2" onclick="custom_link" link="url:https%3A%2F%2Fwww.red-gate.com%2Fsimple-talk%2Fdatabases%2Fsql-server%2Fvalidate-json-sql-server-isjson-csharp%2F||target:%20_blank|" animate="afr" animate_delay="1"]
+[/vc_column][/vc_row][vc_row css=".vc_custom_1633617659553{margin-top: -50px !important;margin-bottom: -50px !important;}"][vc_column width="2/3"]
+[vc_column_text]<h3>[Video] Office Hours: Reflecting on Microsoft Ignite from Cabo</h3>
+<p>In "<strong>[Video] Office Hours: Reflecting on Microsoft Ignite from Cabo</strong>", Brent Ozar gives a deliberately SQL-focused take on Ignite, noting that the conference had surprisingly little database news. He highlights cross-database queries in Azure SQL Hyperscale and the reworked Copilot experience in SSMS, then moves into questions from DBAs on career direction, ETL choices, PostgreSQL, and query tuning. It is an informal video recap rather than a broad feature-by-feature roundup, which makes it a useful counterweight to the larger Fabric-focused event coverage. Ozar's community Q&A keeps the discussion grounded in what database practitioners are actually trying to decide. A candid post-event debrief without the keynote gloss.</p>
+<p>Author: Brent Ozar</p>[/vc_column_text]
+[us_btn label="Read more" link="url:https%3A%2F%2Fwww.brentozar.com%2Farchive%2F2026%2F11%2Fvideo-office-hours-reflecting-on-microsoft-ignite-from-cabo%2F|title:Read%20more|target:%20_blank|"]
+[us_separator size="small"]
+[/vc_column][vc_column width="1/3" offset="vc_hidden-xs"]
+[us_image image="2835" size="medium" align="right" style="shadow-2" onclick="custom_link" link="url:https%3A%2F%2Fwww.brentozar.com%2Farchive%2F2026%2F11%2Fvideo-office-hours-reflecting-on-microsoft-ignite-from-cabo%2F||target:%20_blank|" animate="afr" animate_delay="1"]
+[/vc_column][/vc_row]

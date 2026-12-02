@@ -14,6 +14,10 @@
 {# Articles sharing a category reuse the same placeholder (one image upload #}
 {# per unique category). DEFAULT_MEDIA_IDS in finalize.py uses same slugs.  #}
 {#                                                                          #}
+[vc_row][vc_column][vc_column_text]
+<h1>dataMinds News Round up -<br />
+{{ month_name }} {{ year }}</h1>
+[/vc_column_text][/vc_column][/vc_row]
 {# Fill in real WordPress media IDs with scripts/finalize.py.               #}
 [us_separator size="large"]
 {% for a in articles %}
